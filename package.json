@@ -1,0 +1,9 @@
+{
+  "name": "meshome",
+  "version": "2.0.0",
+  "private": true,
+  "description": "E2E Cyber Tool Atlas by Uttkarsh Verma. Confidential.",
+  "engines": { "node": ">=18" },
+  "dependencies": { "exceljs": "^4.4.0" },
+  "scripts": { "test": "node test/run.js" }
+}
